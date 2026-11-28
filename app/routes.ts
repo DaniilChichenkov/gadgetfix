@@ -28,6 +28,7 @@ export default [
       ),
 
       // Price routes
+      route("prices", "routes/prices.tsx"),
     ]),
   ]),
 ] satisfies RouteConfig;
