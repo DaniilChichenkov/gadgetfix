@@ -7,6 +7,7 @@ import {
   Gamepad2,
   ArrowDown,
   MoveDown,
+  ChevronDown,
 } from "lucide-react";
 import { Link, useParams } from "react-router";
 import { type ReactNode } from "react";
@@ -127,6 +128,9 @@ export default function DeviceCategoriesSection() {
           >
             Что нужно отремонтировать?
           </h2>
+          <p className="text-xs text-slate-700 mt-5">
+            Выберите категорию устройств
+          </p>
 
           <div className="w-full grid grid-cols-2 md:grid-cols-5 gap-2 mt-2">
             {categoriesConfig.map((item) => (
@@ -137,7 +141,10 @@ export default function DeviceCategoriesSection() {
             ))}
           </div>
         </div>
-        <MoveDown className="mx-auto" />
+
+        <div className="divider">
+          <ChevronDown className="shrink-0" />
+        </div>
       </div>
     </section>
   );

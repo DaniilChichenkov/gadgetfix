@@ -86,15 +86,17 @@ const DrawerMenu = () => {
     <ul className="menu z-100 bg-base-200 min-h-full w-11/12 md:w-6/12 p-4 rounded-bl-lg rounded-tl-lg [--menu-active-bg:transparent] [--menu-active-fg:inherit] overflow-y-scroll">
       <li>
         <div className="w-full flex justify-start items-center relative">
-          <picture>
-            <source media="(min-width: 1024px)" srcSet={LogoLG} />
-            <source media="(min-width: 768px)" srcSet={LogoMD} />
-            <img
-              src={LogoSM}
-              alt="GADGET"
-              className="w-28 md:w-36 lg:w-44 h-auto object-contain"
-            />
-          </picture>
+          <Link className="cursor-pointer" to={`/${lang}`}>
+            <picture>
+              <source media="(min-width: 1024px)" srcSet={LogoLG} />
+              <source media="(min-width: 768px)" srcSet={LogoMD} />
+              <img
+                src={LogoSM}
+                alt="GADGET"
+                className="w-28 md:w-36 lg:w-44 h-auto object-contain"
+              />
+            </picture>
+          </Link>
           <label
             htmlFor="my-drawer-2"
             className="btn btn-square flex justify-center items-center rounded-lg bg-base-300 ml-auto"
@@ -216,15 +218,17 @@ const NavBar = () => {
     <div className="navbar bg-base-100 max-w-7xl mx-auto shadow-none border-none">
       <div className="navbar-start">
         {/* Logo */}
-        <picture>
-          <source media="(min-width: 1024px)" srcSet={LogoLG} />
-          <source media="(min-width: 768px)" srcSet={LogoMD} />
-          <img
-            src={LogoSM}
-            alt="GADGET"
-            className="w-28 md:w-36 lg:w-44 h-auto object-contain"
-          />
-        </picture>
+        <Link to={`/${lang}`}>
+          <picture>
+            <source media="(min-width: 1024px)" srcSet={LogoLG} />
+            <source media="(min-width: 768px)" srcSet={LogoMD} />
+            <img
+              src={LogoSM}
+              alt="GADGET"
+              className="w-28 md:w-36 lg:w-44 h-auto object-contain"
+            />
+          </picture>
+        </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
