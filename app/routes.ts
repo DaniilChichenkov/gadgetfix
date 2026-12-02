@@ -29,6 +29,12 @@ export default [
 
       // Price routes
       route("prices", "routes/prices.tsx"),
+
+      // Blog routes
+      route("blog", "routes/blog.tsx"),
+
+      // Blog article route
+      route("blog/:articleId", "routes/blogArticle.tsx"),
     ]),
   ]),
 ] satisfies RouteConfig;
