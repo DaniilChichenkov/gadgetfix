@@ -1,7 +1,6 @@
 import imageExample from "~/src/smarthponeServices.png";
 import imageBeforeExample from "~/src/phoneBefore.png";
 import imageAfterExample from "~/src/phoneAfter.png";
-import { ArticleListItem } from "~/pages/blog";
 
 type GalleryImage = {
   imageSrc: string;
@@ -93,12 +92,12 @@ const BlogArticleContent = () => {
       aria-labelledby="services-hero-title"
       className="mx-auto w-full max-w-7xl py-4 sm:px-6 lg:px-8"
     >
-      <div className="px-5">
+      <div className="px-5 relative">
         <div className="w-full grid grid-cols-1 md:grid-cols-4">
           {/* Selector */}
           <select
             defaultValue="В этой статье"
-            className="select bg-blue-50 rounded-lg border-none font-semibold md:hidden"
+            className="select bg-blue-50 rounded-lg border-none font-semibold md:hidden flex fle-col gap-y-3"
           >
             <option disabled={true}>В этой статье</option>
             <option>Что показала диагностика</option>
@@ -107,8 +106,9 @@ const BlogArticleContent = () => {
           </select>
 
           {/* Article guide */}
-          <div className="w-full">
-            <h3 className="leading-tight font-extrabold tracking-tight text-slate-950 text-lg">
+
+          <div className="w-full hidden md:block sticky top-3 self-start">
+            <h3 className="leading-tight font-extrabold tracking-tight text-slate-950 text-lg lg:text-xl">
               В этой статье
             </h3>
             <div className="flex flex-col items-start gap-1 mt-2">
@@ -121,13 +121,26 @@ const BlogArticleContent = () => {
               <a href="" className="text-sm text-slate-600 leading-relaxed">
                 Что показала диагностика
               </a>
-              <a href="" className="text-sm text-slate-600 leading-relaxed">
+              <a href=""  className="text-xs lg:text-sm text-slate-950 leading-relaxed relative after:absolute after:bottom-0
+                           after:left-0 after:w-full after:h-0.5
+                           after:bg-blue-500 after:content-['']">
                 Что показала диагностика
+              </a>
+              <a
+                href=""
+                className="text-xs lg:text-sm text-slate-600 leading-relaxed"
+              >
+                Что показала диагностика
+              </a>
+              <a
+                href=""
+                className="text-xs lg:text-sm text-slate-600 leading-relaxed"
+              >
               </a>
             </div>
           </div>
 
-          <div className="flex flex-col mt-5 md:mt-0 md:col-start-2 md:col-span-3">
+          <div className="flex flex-col mt-5 md:mt-0 md:col-start-2 md:col-span-3 pl-5">
             <BlogArticleContentHeader
               withMargin={false}
               header="Что показала диагностика"
@@ -161,20 +174,7 @@ const BlogArticleContent = () => {
                 </button>
               </div>
             </section>
-
-            {/* Additional articles to read */}
-            <BlogArticleContentHeader header="Читайте также" />
-            <div className="w-full mt-5 grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-5">
-              {blogArticles.map((article) => (
-                <ArticleListItem
-                  key={article.header}
-                  header={article.header}
-                  category={article.category}
-                />
-              ))}
-            </div>
           </div>
-        </div>
       </div>
     </section>
   );
