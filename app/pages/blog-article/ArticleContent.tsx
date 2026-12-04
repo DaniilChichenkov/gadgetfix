@@ -121,14 +121,11 @@ const BlogArticleContent = () => {
               <a href="" className="text-sm text-slate-600 leading-relaxed">
                 Что показала диагностика
               </a>
-              <a href=""  className="text-xs lg:text-sm text-slate-950 leading-relaxed relative after:absolute after:bottom-0
+              <a
+                href=""
+                className="text-xs lg:text-sm text-slate-950 leading-relaxed relative after:absolute after:bottom-0
                            after:left-0 after:w-full after:h-0.5
-                           after:bg-blue-500 after:content-['']">
-                Что показала диагностика
-              </a>
-              <a
-                href=""
-                className="text-xs lg:text-sm text-slate-600 leading-relaxed"
+                           after:bg-blue-500 after:content-['']"
               >
                 Что показала диагностика
               </a>
@@ -136,7 +133,12 @@ const BlogArticleContent = () => {
                 href=""
                 className="text-xs lg:text-sm text-slate-600 leading-relaxed"
               >
+                Что показала диагностика
               </a>
+              <a
+                href=""
+                className="text-xs lg:text-sm text-slate-600 leading-relaxed"
+              ></a>
             </div>
           </div>
 
@@ -175,6 +177,7 @@ const BlogArticleContent = () => {
               </div>
             </section>
           </div>
+        </div>
       </div>
     </section>
   );
