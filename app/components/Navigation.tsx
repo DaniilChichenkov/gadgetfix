@@ -44,7 +44,7 @@ const drawerMenuConfig = {
     {
       text: "Наши работы",
       icon: <Image />,
-      to: "works",
+      to: "our-works",
     },
     {
       text: "О компании",

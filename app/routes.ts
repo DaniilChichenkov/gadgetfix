@@ -30,11 +30,14 @@ export default [
       // Price routes
       route("prices", "routes/prices.tsx"),
 
-      // Blog routes
+      // All blog routes
       route("blog", "routes/blog.tsx"),
 
       // Blog article route
       route("blog/:articleId", "routes/blogArticle.tsx"),
+
+      // All portflio route
+      route("our-works", "routes/ourWorks.tsx"),
     ]),
   ]),
 ] satisfies RouteConfig;
