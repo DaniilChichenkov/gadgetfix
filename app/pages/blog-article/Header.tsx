@@ -1,6 +1,8 @@
 import { ChevronLeft, Clock } from "lucide-react";
 import { Link } from "react-router";
 
+import { Breadcrumbs } from "~/components";
+
 import imageExample from "~/src/heroExample.png";
 
 const BlogArticleHeader = () => {
@@ -11,6 +13,8 @@ const BlogArticleHeader = () => {
     >
       <div className="w-full p-5 grid grid-cols-1 md:grid-cols-2 place-items-center gap-5">
         <div className="w-full">
+          <Breadcrumbs />
+
           <Link
             to={"/en/blog"}
             className="flex justify-start items-center text-blue-500 gap-1 font-semibold"

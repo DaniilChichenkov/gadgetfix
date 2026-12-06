@@ -4,7 +4,7 @@ import {
   IndividualCaseContentResult,
 } from "~/pages/ourWorksInvidiualCase";
 
-import { RepairPreFooter } from "~/pages/services";
+import { RepairPreFooter, RepairFaqAndGuidesSection } from "~/pages/services";
 
 const OurWorksIndividualCase = () => {
   return (
@@ -12,6 +12,7 @@ const OurWorksIndividualCase = () => {
       <IndividualCaseHeader />
       <IndividualCaseContent />
       <IndividualCaseContentResult />
+      <RepairFaqAndGuidesSection />
       <RepairPreFooter />
     </>
   );
