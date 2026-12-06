@@ -1,6 +1,13 @@
 import { Breadcrumbs } from "~/components";
 
-import { FeaturedCase, WorkCasesSelector, WorksList } from "~/pages/ourWorks";
+import {
+  FeaturedCase,
+  WorkCasesSelector,
+  WorksList,
+  WorksPaggination,
+} from "~/pages/ourWorks";
+
+import { RepairPreFooter } from "~/pages/services";
 
 const OurWorksRoute = () => {
   return (
@@ -27,6 +34,8 @@ const OurWorksRoute = () => {
       <FeaturedCase />
       <WorkCasesSelector />
       <WorksList />
+      <WorksPaggination />
+      <RepairPreFooter />
     </>
   );
 };

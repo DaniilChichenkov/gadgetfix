@@ -38,6 +38,9 @@ export default [
 
       // All portflio route
       route("our-works", "routes/ourWorks.tsx"),
+
+      // Individual portfolio case route
+      route("our-works/:caseId", "routes/ourWorksIndividualCase.tsx"),
     ]),
   ]),
 ] satisfies RouteConfig;

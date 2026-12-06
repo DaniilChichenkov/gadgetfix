@@ -106,7 +106,6 @@ const BlogArticleContent = () => {
           </select>
 
           {/* Article guide */}
-
           <div className="w-full hidden md:block sticky top-3 self-start">
             <h3 className="leading-tight font-extrabold tracking-tight text-slate-950 text-lg lg:text-xl">
               В этой статье
@@ -142,7 +141,7 @@ const BlogArticleContent = () => {
             </div>
           </div>
 
-          <div className="flex flex-col mt-5 md:mt-0 md:col-start-2 md:col-span-3 pl-5">
+          <div className="flex flex-col mt-5 md:mt-0 md:col-start-2 md:col-span-3 md:pl-5">
             <BlogArticleContentHeader
               withMargin={false}
               header="Что показала диагностика"
