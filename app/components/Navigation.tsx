@@ -13,6 +13,7 @@ import {
   ArrowRight,
   ChevronRight,
   ArrowUpRight,
+  PencilLine,
 } from "lucide-react";
 import { Link, NavLink, useLocation, useParams } from "react-router";
 
@@ -127,11 +128,18 @@ const DrawerMenu = () => {
         </div>
       </li>
 
+      {/* Enquiry button for tablets */}
+      <li className="py-2 border-gray-200 hidden md:block border-b">
+        <button className="w-full flex justify-start items-center gap-5 font-bold text-lg">
+          <PencilLine /> Заявка <ChevronRight className="ml-auto" />
+        </button>
+      </li>
+
       {/* Links */}
       {drawerMenuConfig.navLinks.map((item, i, arr) => (
         <li
           key={item.text}
-          className={`${i === 0 && "mt-3"} ${i < arr.length - 1 && "border-b"} py-2 border-gray-200`}
+          className={`${i === 0 && "mt-3 md:mt-0"} ${i < arr.length - 1 && "border-b"} py-2 border-gray-200`}
         >
           <NavLink
             to={`/${lang}/${item.to}`}

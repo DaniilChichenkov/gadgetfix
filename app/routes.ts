@@ -41,6 +41,9 @@ export default [
 
       // Individual portfolio case route
       route("our-works/:caseId", "routes/ourWorksIndividualCase.tsx"),
+
+      // About
+      route("about", "routes/about.tsx"),
     ]),
   ]),
 ] satisfies RouteConfig;

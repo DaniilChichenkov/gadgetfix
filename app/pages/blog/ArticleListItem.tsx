@@ -10,7 +10,10 @@ const ArticleListItem = ({
   header: string;
 }) => {
   return (
-    <article className="relative overflow-hidden rounded-xl bg-white shadow-xs ring-1 ring-gray-200 transition-shadow hover:shadow-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-indigo-600">
+    <Link
+      to={`/ru/blog/1`}
+      className="relative overflow-hidden rounded-xl bg-white shadow-xs ring-1 ring-gray-200 transition-shadow hover:shadow-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-indigo-600"
+    >
       <img
         alt=""
         src={`${imageExample}?auto=format&fit=crop&q=80&w=1160`}
@@ -24,22 +27,16 @@ const ArticleListItem = ({
           <p className="text-sm text-slate-600">5 мин</p>
         </div>
         <h3 className="mt-1 text-lg font-semibold text-gray-900">
-          <a
-            href="#"
-            className="after:absolute after:inset-0 focus-visible:outline-none mt-2"
-          >
+          <p className="after:absolute after:inset-0 focus-visible:outline-none mt-2">
             {header}
-          </a>
+          </p>
         </h3>
-        <Link
-          to={"/ru/blog/1"}
-          className="flex justify-start items-center gap-2 mt-5 text-blue-500"
-        >
+        <div className="flex justify-start items-center gap-2 mt-5 text-blue-500">
           Читать
           <ArrowUpRight />
-        </Link>
+        </div>
       </div>
-    </article>
+    </Link>
   );
 };
 

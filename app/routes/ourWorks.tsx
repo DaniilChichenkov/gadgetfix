@@ -7,7 +7,7 @@ import {
   WorksPaggination,
 } from "~/pages/ourWorks";
 
-import { RepairPreFooter } from "~/pages/services";
+import { RepairPreFooter, RepairFaqAndGuidesSection } from "~/pages/services";
 
 const OurWorksRoute = () => {
   return (
@@ -35,6 +35,7 @@ const OurWorksRoute = () => {
       <WorkCasesSelector />
       <WorksList />
       <WorksPaggination />
+      <RepairFaqAndGuidesSection />
       <RepairPreFooter />
     </>
   );
