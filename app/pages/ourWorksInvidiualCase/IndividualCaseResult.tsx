@@ -61,10 +61,15 @@ const IndividualCaseContentResult = () => {
             </div>
             <div className="diff-resizer"></div>
           </figure>
-          <div className="w-full flex justify-start items-center text-sm leading-relaxed text-slate-600 mt-2">
+          <div className="w-full lg:flex justify-start items-center text-sm leading-relaxed text-slate-600 mt-2 hidden">
             <ArrowLeft className="p-0 m-0" />
             <ArrowRight className="p-0 m-0" />
             <p className="ml-2">Потяните разделитель для сравнения</p>
+          </div>
+          <div className="w-full flex justify-start items-center text-sm leading-relaxed text-slate-600 mt-2 lg:hidden">
+            <p className="ml-2">
+              Нажмите на разные стороны для сравнения для сравнения
+            </p>
           </div>
         </div>
 
