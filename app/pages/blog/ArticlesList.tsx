@@ -53,7 +53,7 @@ const ArticlesList = () => {
       aria-labelledby="services-hero-title"
       className="mx-auto w-full max-w-7xl py-4 sm:px-6 lg:px-8 pt-0"
     >
-      <div className="w-full px-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-5 gap-x-5">
+      <div className="w-full px-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-5 gap-x-5 items-start">
         {blogArticles.map((article) => (
           <ArticleListItem
             key={article.header}
