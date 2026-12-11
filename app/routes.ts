@@ -10,7 +10,6 @@ export default [
   // Language redirect
   index("routes/index.tsx"),
 
-  // Home page
   ...prefix("/:lang", [
     layout("layouts/MainLayout.tsx", [
       // Home page
@@ -45,5 +44,17 @@ export default [
       // About
       route("about", "routes/about.tsx"),
     ]),
+
+    // Admin dashboard
+    // prefix("dashboard", [layout("layouts/AdminLayout.tsx", [
+    //
+    // ])]),
+    //
+    route("dashboard", "layouts/AdminLayout.tsx"),
+
+    // Login for employees
+    route("/login-employee", "routes/loginEmployee.tsx"),
   ]),
+
+  // Admin routes
 ] satisfies RouteConfig;
